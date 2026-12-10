@@ -2,8 +2,10 @@
 
 For agent rules see `AGENTS.md`. This is for a human with a terminal.
 
-abc is the public learning environment behind
-[c1assr00m.rand0m.ai](https://c1assr00m.rand0m.ai): lessons, labs, missions.
+abc is the public learning environment (c1assr00m): lessons, labs, missions.
+Read it here on GitHub. The planned c1assr00m.rand0m.ai host is not part of
+the current setup (the app is at randomknights.ai; rand0m.ai lapses in
+November 2027).
 It is Markdown. There is no build, no toolchain, and no secret.
 
 ## Quick start
@@ -24,8 +26,8 @@ guided path; each lesson has a matching lab.
 "shipping" for this repo, and CI only checks that the required files exist and
 are non-empty.
 
-If the hosted site at c1assr00m.rand0m.ai is stale or wrong, that is a hosting
-question for the app/site side, not this repo.
+If a hosted copy of this content is stale or wrong, that is a hosting question
+for the app/site side, not this repo.
 
 ## How to roll back
 

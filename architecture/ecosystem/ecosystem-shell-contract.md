@@ -1,5 +1,11 @@
 # Ecosystem Shell Contract
 
+> Update 2026-12-10: the app is Rand0m AI at https://randomknights.ai (rand0m.ai
+> still serves until it lapses in November 2027). The per-app rand0m.ai
+> subdomains in this file are not part of the current setup. The eng sites
+> (randomly.engineering, knightly.engineering) were archived on 2026-12-08;
+> random1y and knight1y live at randomknights.ai/random1y and /knight1y.
+
 ## Status
 
 This document is the architectural source of truth for the shared ecosystem
